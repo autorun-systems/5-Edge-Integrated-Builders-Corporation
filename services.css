@@ -686,3 +686,11 @@
     animation-duration: .01ms !important;
   }
 }
+
+/* Allow scrolling on Services page only */
+html:has(.services-page),
+body:has(.services-page) {
+  height: auto !important;
+  min-height: 100%;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;

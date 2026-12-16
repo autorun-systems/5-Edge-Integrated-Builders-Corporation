@@ -697,3 +697,46 @@ body:has(.services-page) {
   overflow-x: hidden !important;
   overflow-y: auto !important;
 }
+
+/* =========================================
+   SERVICES PAGE — WHITE HEADER OVERRIDE
+   ========================================= */
+
+body.services-page header.header {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  width: 100% !important;
+  height: 88px !important;
+  background: #ffffff !important;
+  color: #123d2b !important;
+  border-bottom: 1px solid #e5e9e4 !important;
+  z-index: 1000 !important;
+}
+
+body.services-page header.header .nav-wrap {
+  background: #ffffff !important;
+}
+
+body.services-page header.header nav a:not(.nav-cta) {
+  color: #123d2b !important;
+}
+
+body.services-page header.header .brand img {
+  filter: none !important;
+}
+
+@media (max-width: 640px) {
+  body.services-page header.header {
+    height: 72px !important;
+  }
+
+  body.services-page header.header nav {
+    background: #ffffff !important;
+  }
+
+  body.services-page header.header nav a:not(.nav-cta) {
+    color: #123d2b !important;
+  }
+}

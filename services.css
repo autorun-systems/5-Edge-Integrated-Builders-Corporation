@@ -10,10 +10,10 @@
 }
 
 .services-page .header {
-  position: absolute;
-  color: #fff;
-  background: rgba(8, 39, 29, .18);
-  border-bottom: 1px solid rgba(255,255,255,.22);
+  position: relative;
+  background: #ffffff;
+  color: #17231d;
+  border-bottom: 1px solid #e5e9e5;
 }
 
 .services-page .brand {
@@ -23,6 +23,10 @@
 
 .services-page .brand img {
   display: block;
+}
+
+.services-page nav a {
+  color: #17231d;
 }
 
 .services-page nav a.active {
@@ -566,9 +570,7 @@
 }
 
 @media (max-width: 640px) {
-  .services-page .header {
-    background: rgba(8,39,29,.32);
-  }
+
   .services-page .services-hero {
     min-height: 650px;
     height: 92svh;
